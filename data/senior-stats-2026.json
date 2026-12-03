@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "matches": [
     {
       "matchId": 7318343,
@@ -3244,6 +3244,14 @@
       ]
     },
     {
+      "matchId": 7706401,
+      "date": "07/06/2026",
+      "team": "Under 9",
+      "category": "excluded-junior",
+      "opponent": "Whitley Hall CC",
+      "players": []
+    },
+    {
       "matchId": 7706402,
       "date": "07/06/2026",
       "team": "Under 9",
@@ -3257,14 +3265,6 @@
       "team": "Under 9",
       "category": "excluded-junior",
       "opponent": "Harthill CC",
-      "players": []
-    },
-    {
-      "matchId": 7706401,
-      "date": "07/06/2026",
-      "team": "Under 9",
-      "category": "excluded-junior",
-      "opponent": "Whitley Hall CC",
       "players": []
     },
     {
@@ -3894,14 +3894,6 @@
       ]
     },
     {
-      "matchId": 7706319,
-      "date": "14/06/2026",
-      "team": "Under 9",
-      "category": "excluded-junior",
-      "opponent": "Frecheville Community CC",
-      "players": []
-    },
-    {
       "matchId": 7706396,
       "date": "14/06/2026",
       "team": "Under 9",
@@ -3915,6 +3907,14 @@
       "team": "Under 9",
       "category": "excluded-junior",
       "opponent": "Millhouses Works CC",
+      "players": []
+    },
+    {
+      "matchId": 7706319,
+      "date": "14/06/2026",
+      "team": "Under 9",
+      "category": "excluded-junior",
+      "opponent": "Frecheville Community CC",
       "players": []
     },
     {
@@ -4817,14 +4817,6 @@
       ]
     },
     {
-      "matchId": 7706383,
-      "date": "28/06/2026",
-      "team": "Under 9",
-      "category": "excluded-junior",
-      "opponent": "Sheffield Collegiate CC",
-      "players": []
-    },
-    {
       "matchId": 7706343,
       "date": "28/06/2026",
       "team": "Under 9",
@@ -4838,6 +4830,14 @@
       "team": "Under 9",
       "category": "excluded-junior",
       "opponent": "Oughtibridge CC",
+      "players": []
+    },
+    {
+      "matchId": 7706383,
+      "date": "28/06/2026",
+      "team": "Under 9",
+      "category": "excluded-junior",
+      "opponent": "Sheffield Collegiate CC",
       "players": []
     },
     {
@@ -5211,6 +5211,14 @@
       ]
     },
     {
+      "matchId": 7706416,
+      "date": "05/07/2026",
+      "team": "Under 9",
+      "category": "excluded-junior",
+      "opponent": "Wickersley Old Village CC",
+      "players": []
+    },
+    {
       "matchId": 7706400,
       "date": "05/07/2026",
       "team": "Under 9",
@@ -5224,14 +5232,6 @@
       "team": "Under 9",
       "category": "excluded-junior",
       "opponent": "Hollinsend Methodist CC",
-      "players": []
-    },
-    {
-      "matchId": 7706416,
-      "date": "05/07/2026",
-      "team": "Under 9",
-      "category": "excluded-junior",
-      "opponent": "Wickersley Old Village CC",
       "players": []
     },
     {
@@ -5827,6 +5827,14 @@
       ]
     },
     {
+      "matchId": 7706399,
+      "date": "12/07/2026",
+      "team": "Under 9",
+      "category": "excluded-junior",
+      "opponent": "Millhouses Works CC",
+      "players": []
+    },
+    {
       "matchId": 7706395,
       "date": "12/07/2026",
       "team": "Under 9",
@@ -5840,14 +5848,6 @@
       "team": "Under 9",
       "category": "excluded-junior",
       "opponent": "Aston Hall CC",
-      "players": []
-    },
-    {
-      "matchId": 7706399,
-      "date": "12/07/2026",
-      "team": "Under 9",
-      "category": "excluded-junior",
-      "opponent": "Millhouses Works CC",
       "players": []
     },
     {
@@ -10025,6 +10025,92 @@
           "wickets": 1,
           "runsConceded": 13,
           "overs": "3.0"
+        }
+      ]
+    },
+    {
+      "matchId": 7764530,
+      "date": "01/12/2026",
+      "team": "U11 Mixed Indoor Hardball",
+      "category": "excluded-junior",
+      "opponent": "Bradfield Village Fellowship CC",
+      "players": [
+        {
+          "name": "Alexander McArdle",
+          "kind": "bowling",
+          "wickets": 3,
+          "runsConceded": 8,
+          "overs": "2.0"
+        },
+        {
+          "name": "Michael Caswell",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 18,
+          "overs": "2.0"
+        },
+        {
+          "name": "Imogen Flanagan",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 15,
+          "overs": "2.0"
+        },
+        {
+          "name": "Oliver Keeler",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 30,
+          "overs": "2.0"
+        },
+        {
+          "name": "Elliott Wood",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 6,
+          "overs": "1.0"
+        },
+        {
+          "name": "Oliver Keeler",
+          "kind": "batting",
+          "runs": 5,
+          "balls": 8,
+          "dismissal": null
+        },
+        {
+          "name": "Imogen Flanagan",
+          "kind": "batting",
+          "runs": 5,
+          "balls": 10,
+          "dismissal": null
+        },
+        {
+          "name": "Ted Savage",
+          "kind": "batting",
+          "runs": 6,
+          "balls": 12,
+          "dismissal": null
+        },
+        {
+          "name": "Elliott Wood",
+          "kind": "batting",
+          "runs": 0,
+          "balls": 6,
+          "dismissal": null
+        },
+        {
+          "name": "Alexander McArdle",
+          "kind": "batting",
+          "runs": 22,
+          "balls": 9,
+          "dismissal": null
+        },
+        {
+          "name": "Michael Caswell",
+          "kind": "batting",
+          "runs": 1,
+          "balls": 9,
+          "dismissal": null
         }
       ]
     }

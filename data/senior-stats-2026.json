@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "matches": [
     {
       "matchId": 7318343,
@@ -10110,6 +10110,99 @@
           "kind": "batting",
           "runs": 1,
           "balls": 9,
+          "dismissal": null
+        }
+      ]
+    },
+    {
+      "matchId": 7759520,
+      "date": "13/12/2026",
+      "team": "Womens Indoor SB",
+      "category": "women",
+      "opponent": "Norton Woodseats CC",
+      "players": [
+        {
+          "name": "Carys Lindley",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 18,
+          "overs": "2.0"
+        },
+        {
+          "name": "Katie Thorpe",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 20,
+          "overs": "2.0"
+        },
+        {
+          "name": "Taryn Grieve",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 24,
+          "overs": "2.0"
+        },
+        {
+          "name": "Victoria Fisher",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 19,
+          "overs": "2.0"
+        },
+        {
+          "name": "Izzy Murray",
+          "kind": "bowling",
+          "wickets": 0,
+          "runsConceded": 20,
+          "overs": "2.0"
+        },
+        {
+          "name": "Keeley Christon",
+          "kind": "bowling",
+          "wickets": 2,
+          "runsConceded": 20,
+          "overs": "2.0"
+        },
+        {
+          "name": "Carys Lindley",
+          "kind": "batting",
+          "runs": 15,
+          "balls": 16,
+          "dismissal": null
+        },
+        {
+          "name": "Victoria Fisher",
+          "kind": "batting",
+          "runs": 7,
+          "balls": 8,
+          "dismissal": null
+        },
+        {
+          "name": "Keeley Christon",
+          "kind": "batting",
+          "runs": 16,
+          "balls": 13,
+          "dismissal": null
+        },
+        {
+          "name": "Katie Thorpe",
+          "kind": "batting",
+          "runs": 11,
+          "balls": 11,
+          "dismissal": null
+        },
+        {
+          "name": "Izzy Murray",
+          "kind": "batting",
+          "runs": 19,
+          "balls": 10,
+          "dismissal": null
+        },
+        {
+          "name": "Taryn Grieve",
+          "kind": "batting",
+          "runs": 15,
+          "balls": 14,
           "dismissal": null
         }
       ]
